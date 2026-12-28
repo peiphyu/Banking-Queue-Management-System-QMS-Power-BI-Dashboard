@@ -38,17 +38,17 @@ Coverage: 300+ banking branches
 
 ## Key Performance Indicators (KPIs)
 
-### KPI :  Business Purpose
-#### Total Tickets : Monitor overall customer demand and service volume
-#### Tickets by Booking Channel : Understand customer booking preferences
-#### Maximum Waiting Time : Identify extreme customer waiting experiences
-#### Maximum Serving Time : Identify unusually long service durations
-#### SLA Meet Branch Count : Monitor branches achieving SLA target
-#### SLA Not Meet Branch Count : Identify branches requiring improvement
-#### SLA Achievement % : Evaluate overall service compliance
-#### Monthly Ticket Trend : Monitor changes in customer demand
-#### Tickets by Customer Segment : Understand customer segment distribution
-#### Ticket-Level Details : Investigate individual service transactions
+#### KPI :  Business Purpose
+##### Total Tickets : Monitor overall customer demand and service volume
+##### Tickets by Booking Channel : Understand customer booking preferences
+##### Maximum Waiting Time : Identify extreme customer waiting experiences
+##### Maximum Serving Time : Identify unusually long service durations
+##### SLA Meet Branch Count : Monitor branches achieving SLA target
+##### SLA Not Meet Branch Count : Identify branches requiring improvement
+##### SLA Achievement % : Evaluate overall service compliance
+##### Monthly Ticket Trend : Monitor changes in customer demand
+##### Tickets by Customer Segment : Understand customer segment distribution
+##### Ticket-Level Details : Investigate individual service transactions
 
 ## Key Business Questions & Insights
 ##### ❓Business Question : How many tickets were served across all branches?
