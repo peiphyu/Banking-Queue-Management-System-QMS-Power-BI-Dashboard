@@ -92,15 +92,15 @@ Implemented Dynamic Row-Level Security to provide secure and role-based access t
 #### Implementation: Dynamic RLS using USERPRINCIPALNAME() and user-to-branch/region mapping tables.
 ##### This approach enables centralized security management without creating separate reports for different management levels.
 
-## Technical Process & Methodology
-#### Data Import: Imported raw QMS data into Power BI.
-#### Data Quality Assessment: Identified missing values, duplicate records, and data inconsistencies.
-#### Data Transformation: Cleaned, standardized, and transformed data using Power Query.
-#### Data Modelling: Developed a structured data model using fact and dimension tables.
-#### DAX Development: Created measures for ticket volume, waiting time, serving time, SLA performance, and branch rankings.
-#### Dashboard Development: Designed interactive dashboards with slicers, and detailed operational analysis.
-#### Security Implementation: Configured Dynamic RLS for Branch Managers, Regional Managers, Admins, and Executives.
-#### Validation: Tested KPI calculations, filtering behavior, and role-based data access.
+### Technical Process & Methodology
+##### Data Import: Imported raw QMS data into Power BI.
+##### Data Quality Assessment: Identified missing values, duplicate records, and data inconsistencies.
+##### Data Transformation: Cleaned, standardized, and transformed data using Power Query.
+##### Data Modelling: Developed a structured data model using fact and dimension tables.
+##### DAX Development: Created measures for ticket volume, waiting time, serving time, SLA performance, and branch rankings.
+##### Dashboard Development: Designed interactive dashboards with slicers, and detailed operational analysis.
+##### Security Implementation: Configured Dynamic RLS for Branch Managers, Regional Managers, Admins, and Executives.
+##### Validation: Tested KPI calculations, filtering behavior, and role-based data access.
 
 ## Tools & Technologies
 ##### Microsoft Power BI
