@@ -36,6 +36,9 @@ Coverage: 300+ banking branches
 ###### Serving Time
 ###### SLA Status
 
+## Queue Management System (QMS) Power BI Dashboard
+<a href="https://github.com/peiphyu/Banking-Queue-Management-System-QMS-Power-BI-Dashboard/blob/main/QMS_Dashboard.pbix"> View Dashboard </a>
+
 ## Key Performance Indicators (KPIs)
 
 #### KPI :  Business Purpose
