@@ -5,13 +5,13 @@ The Banking Queue Management System (QMS) Dashboard is an interactive Power BI s
 The dashboard provides actionable insights into branch performance, waiting times, service durations, customer behavior, and operational bottlenecks. It enables management to identify underperforming branches, evaluate service quality, and make data-driven decisions to improve operational efficiency and customer experience.
 
 ## Objectives
- • Monitor banking branch performance across regions and individual branches.
- • Analyze customer queue patterns and booking channel preferences.
- • Evaluate waiting times and service efficiency.
- • Track SLA compliance at branch, service, and teller levels.
- • Identify top-performing and underperforming branches.
- • Provide management with actionable operational insights.
- • Implement Dynamic Row-Level Security (RLS) to ensure secure, role-based data access.
+ ##### • Monitor banking branch performance across regions and individual branches.
+ ##### • Analyze customer queue patterns and booking channel preferences.
+ ##### • Evaluate waiting times and service efficiency.
+ ##### • Track SLA compliance at branch, service, and teller levels.
+ ##### • Identify top-performing and underperforming branches.
+ ##### • Provide management with actionable operational insights.
+ ##### • Implement Dynamic Row-Level Security (RLS) to ensure secure, role-based data access.
 
 ## Dataset Overview
 Dataset: Banking Queue Management System (Demo Dataset)
@@ -51,32 +51,32 @@ Coverage: 300+ banking branches
 #### Ticket-Level Details : Investigate individual service transactions
 
 ## Key Business Questions & Insights
-### ❓Business Question : How many tickets were served across all branches?
-### 🔎 Key Finding : Approximately 60K tickets were served in 2026.
+##### ❓Business Question : How many tickets were served across all branches?
+##### 🔎 Key Finding : Approximately 60K tickets were served in 2026.
 
-### ❓Business Question : What was the maximum customer waiting time?
-### 🔎 Key Finding : 45 minutes.
+##### ❓Business Question : What was the maximum customer waiting time?
+##### 🔎 Key Finding : 45 minutes.
 
-### ❓Business Question : Did all branches meet their SLA targets?
-### 🔎 Key Finding : No. Approximately half of the branches achieved their SLA targets.
+##### ❓Business Question : Did all branches meet their SLA targets?
+##### 🔎 Key Finding : No. Approximately half of the branches achieved their SLA targets.
 
-### ❓Business Question : How many branches failed to meet SLA?
-### 🔎 Key Finding : 320 branches were identified as not meeting their SLA targets.
+##### ❓Business Question : How many branches failed to meet SLA?
+##### 🔎 Key Finding : 320 branches were identified as not meeting their SLA targets.
 
-### ❓Business Question : Which booking channel was most popular?
-### 🔎 Key Finding : Walk-in.
+##### ❓Business Question : Which booking channel was most popular?
+##### 🔎 Key Finding : Walk-in.
 
-### ❓Business Question : Which banking service had the highest demand?
-### 🔎 Key Finding : Cash Deposit, followed by Cash Withdrawal.
+##### ❓Business Question : Which banking service had the highest demand?
+##### 🔎 Key Finding : Cash Deposit, followed by Cash Withdrawal.
 
-### ❓Business Question : Which region demonstrated the strongest performance?
-### 🔎 Key Finding : Yangon Region.
+##### ❓Business Question : Which region demonstrated the strongest performance?
+##### 🔎 Key Finding : Yangon Region.
 
-### ❓Business Question : Which customer segment generated the most tickets?
-### 🔎 Key Finding : Mass Retail.
+##### ❓Business Question : Which customer segment generated the most tickets?
+##### 🔎 Key Finding : Mass Retail.
 
-### ❓Business Question : Which branches performed best and worst?
-### 🔎 Key Finding : Top 10 and Bottom 10 branches are available for comparison in the dashboard.
+##### ❓Business Question : Which branches performed best and worst?
+##### 🔎 Key Finding : Top 10 and Bottom 10 branches are available for comparison in the dashboard.
 
 ## Management Value: 
 These insights help management identify service bottlenecks, prioritize underperforming branches, and develop targeted operational improvement strategies.
