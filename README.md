@@ -37,5 +37,9 @@ Serving Time
 SLA Status
 
 ## Key Performance Indicators (KPIs)
+|heading | heading 2|
+|....... |..........|
+|content | content2 |
+
 KPI                            Business Purpose
 Total Tickets                  Monitor overall customer demand and service volume
